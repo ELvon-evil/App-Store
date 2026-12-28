@@ -1,5 +1,13 @@
 {
   "version": "1.0.0",
+  "logo": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/logo.png",
+  "store_update": {
+    "latest_version": "1.0.0",
+    "download_url": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/store.py",
+    "changelog": "",
+    "mandatory": false,
+    "sha256": ""
+  },
   "categories": [
     {"id": "dev", "name": "تطوير"},
     {"id": "media", "name": "وسائط"},
@@ -11,7 +19,7 @@
       "name": "GIMP",
       "description": "محرر صور احترافي مفتوح المصدر",
       "category": "media",
-      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Gimp_icon.svg/256px-Gimp_icon.svg.png",
+      "icon": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/evil.png",
       "version": "2.10.38",
       "size": "180MB",
       "rating": 4.7,
@@ -24,7 +32,7 @@
       "name": "VS Code",
       "description": "محرر أكواد قوي من مايكروسوفت",
       "category": "dev",
-      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/256px-Visual_Studio_Code_1.35_icon.svg.png",
+      "icon": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/evil.png",
       "version": "1.95.0",
       "size": "95MB",
       "rating": 4.8,
@@ -37,7 +45,7 @@
       "name": "Telegram",
       "description": "مراسل سريع وآمن",
       "category": "media",
-      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/256px-Telegram_logo.svg.png",
+      "icon": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/evil.png",
       "version": "5.5.0",
       "size": "85MB",
       "rating": 4.6,
@@ -45,32 +53,31 @@
       "install": {"type": "flatpak", "id": "org.telegram.desktop", "remote": "flathub"},
       "repo": "https://github.com/telegramdesktop/tdesktop"
     },
-
     {
-  "id": "claude",
-  "name": "Claude",
-  "description": "مساعد الذكاء الاصطناعي من Anthropic",
-  "category": "dev",
-  "icon": "https://pasqualepillitteri.it/uploads/img/news/claude-code-ai-icon.webp",
-  "version": "latest",
-  "size": "~150MB",
-  "rating": 4.8,
-  "screenshots": [],
-  "install": {"type": "apt", "package": "claude-desktop"},
-  "repo": "https://github.com/anthropics/claude-desktop"
-},
-{
-  "id": "brave",
-  "name": "Brave",
-  "description": "متصفح سريع يحجب الإعلانات ويحمي الخصوصية",
-  "category": "media",
-  "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Brave_logo.svg/256px-Brave_logo.svg.png",
-  "version": "latest",
-  "size": "~120MB",
-  "rating": 4.6,
-  "screenshots": [],
-  "install": {"type": "apt", "package": "brave-browser"},
-  "repo": "https://github.com/brave/brave-browser"
-}
+      "id": "claude",
+      "name": "Claude",
+      "description": "مساعد الذكاء الاصطناعي من Anthropic",
+      "category": "dev",
+      "icon": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/evil.png",
+      "version": "latest",
+      "size": "~150MB",
+      "rating": 4.8,
+      "screenshots": [],
+      "install": {"type": "apt", "package": "claude-desktop"},
+      "repo": "https://github.com/anthropics/claude-desktop"
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "description": "متصفح سريع يحجب الإعلانات ويحمي الخصوصية",
+      "category": "media",
+      "icon": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/evil.png",
+      "version": "latest",
+      "size": "~120MB",
+      "rating": 4.6,
+      "screenshots": [],
+      "install": {"type": "apt", "package": "brave-browser"},
+      "repo": "https://github.com/brave/brave-browser"
+    }
   ]
 }
