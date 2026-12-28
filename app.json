@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "logo": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/logo.png",
   "store_update": {
-    "latest_version": "1.0.0",
+    "latest_version": "1.0.2",
     "download_url": "https://raw.githubusercontent.com/ELvon-evil/App-Store/main/store.py",
     "changelog": "",
     "mandatory": false,
