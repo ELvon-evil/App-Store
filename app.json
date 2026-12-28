@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    {"id": "dev", "name": "تطوير"},
+    {"id": "media", "name": "وسائط"},
+    {"id": "games", "name": "ألعاب"}
+  ],
+  "apps": [
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "description": "محرر صور احترافي مفتوح المصدر",
+      "category": "media",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Gimp_icon.svg/256px-Gimp_icon.svg.png",
+      "version": "2.10.38",
+      "size": "180MB",
+      "rating": 4.7,
+      "screenshots": [],
+      "install": {"type": "apt", "package": "gimp"},
+      "repo": "https://github.com/GNOME/gimp"
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "description": "محرر أكواد قوي من مايكروسوفت",
+      "category": "dev",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/256px-Visual_Studio_Code_1.35_icon.svg.png",
+      "version": "1.95.0",
+      "size": "95MB",
+      "rating": 4.8,
+      "screenshots": [],
+      "install": {"type": "snap", "package": "code"},
+      "repo": "https://github.com/microsoft/vscode"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "description": "مراسل سريع وآمن",
+      "category": "media",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/256px-Telegram_logo.svg.png",
+      "version": "5.5.0",
+      "size": "85MB",
+      "rating": 4.6,
+      "screenshots": [],
+      "install": {"type": "flatpak", "id": "org.telegram.desktop", "remote": "flathub"},
+      "repo": "https://github.com/telegramdesktop/tdesktop"
+    }
+  ]
+}
