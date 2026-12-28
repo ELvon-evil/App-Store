@@ -51,7 +51,7 @@
   "name": "Claude",
   "description": "مساعد الذكاء الاصطناعي من Anthropic",
   "category": "dev",
-  "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Claude_AI_logo.svg/256px-Claude_AI_logo.svg.png",
+  "icon": "https://pasqualepillitteri.it/uploads/img/news/claude-code-ai-icon.webp",
   "version": "latest",
   "size": "~150MB",
   "rating": 4.8,
