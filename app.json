@@ -44,6 +44,33 @@
       "screenshots": [],
       "install": {"type": "flatpak", "id": "org.telegram.desktop", "remote": "flathub"},
       "repo": "https://github.com/telegramdesktop/tdesktop"
-    }
+    },
+
+    {
+  "id": "claude",
+  "name": "Claude",
+  "description": "مساعد الذكاء الاصطناعي من Anthropic",
+  "category": "dev",
+  "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Claude_AI_logo.svg/256px-Claude_AI_logo.svg.png",
+  "version": "latest",
+  "size": "~150MB",
+  "rating": 4.8,
+  "screenshots": [],
+  "install": {"type": "apt", "package": "claude-desktop"},
+  "repo": "https://github.com/anthropics/claude-desktop"
+},
+{
+  "id": "brave",
+  "name": "Brave",
+  "description": "متصفح سريع يحجب الإعلانات ويحمي الخصوصية",
+  "category": "media",
+  "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Brave_logo.svg/256px-Brave_logo.svg.png",
+  "version": "latest",
+  "size": "~120MB",
+  "rating": 4.6,
+  "screenshots": [],
+  "install": {"type": "apt", "package": "brave-browser"},
+  "repo": "https://github.com/brave/brave-browser"
+}
   ]
 }
